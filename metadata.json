@@ -1,0 +1,6 @@
+{
+  "name": "凡塵問道",
+  "description": "宣紙古風寫意水墨放置修仙 RPG，含完整洞府養成、回合戰鬥、雙限定保底抽卡、代金券商城與天道 GM 後台。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
